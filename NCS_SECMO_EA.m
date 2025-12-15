@@ -1,4 +1,4 @@
-function [A11,A1,FE]=NCS_SECMO_EA(label,Cons,subnetwork_genes,subnetwork_adjacency,CC)
+function [A1,FE]=NCS_SECMO_EA(label,Cons,subnetwork_genes,subnetwork_adjacency,CC)
 tic;
 D=size(Cons,2);
 maxFE = 150;
@@ -114,4 +114,5 @@ while FE<maxFE
     pause(1);
 end
 end
+
 
