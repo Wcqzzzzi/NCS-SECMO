@@ -69,13 +69,14 @@ for i=1
         end
         runtimes=1;
         for k=1:runtimes
-            [A11,A1,FE]=NCS_SECMO_EA(label,Cons,subnetwork_genes,subnetwork_adjacency,CC);
+            [A1,FE]=NCS_SECMO_EA(label,Cons,subnetwork_genes,subnetwork_adjacency,CC);
         end  
         output_folder = '...\';
         folder_name = fullfile(output_folder, ['BRCA_', num2str(i), '_checkB_', num2str(j)]);
         if ~exist(folder_name, 'dir')
             mkdir(folder_name);
         end
-        save(fullfile(folder_name, 'NCS_SECMO.mat'), 'z', 'BB', 'CC',  'All_Check_B','A1','A11','Cons','FE');
+        save(fullfile(folder_name, 'NCS_SECMO.mat'), 'z', 'BB', 'CC',  'All_Check_B','A1','Cons','FE');
     end
+
 end
