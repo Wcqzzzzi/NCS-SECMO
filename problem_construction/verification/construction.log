@@ -1,0 +1,482 @@
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 6 nonzeros  0s
+0 rows, 3 cols, 0 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      3
+  Dual bound        3
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    3 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     1
+     0
+     0
+     1
+     0
+     0
+     1
+     1
+     1
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+     7
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+    11
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+     4
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+     7
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+     7
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+
+
+k =
+
+     8
+
+
+i =
+
+     1
+
+
+i =
+
+     1
+
+Running HiGHS 1.7.0: Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [1e+00, 2e+00]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Presolving model
+3 rows, 6 cols, 10 nonzeros  0s
+2 rows, 5 cols, 6 nonzeros  0s
+0 rows, 0 cols, 0 nonzeros  0s
+Presolve: Optimal
+
+Solving report
+  Status            Optimal
+  Primal bound      1
+  Dual bound        1
+  Gap               0% (tolerance: 0.01%)
+  Solution status   feasible
+                    1 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (postsolve)
+  Nodes             0
+  LP iterations     0 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+
+找到最优解。
+
+Intlinprog 在根节点处停止，因为<a href = "matlab: helpview('optim','milp_abs_gap','CSHelpWindow');">目标值在最优值的间隙容差范围内</a>，options.AbsoluteGapTolerance = 1e-06。intcon 变量是<a href = "matlab: helpview('optim','milp_integer_within_tolerance','CSHelpWindow');">容差范围内的整数</a>，options.ConstraintTolerance = 1e-06。
+
+
+x =
+
+     1
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     0
+     1
+     0
+     0
+
+
+row_check_B =
+
+     9
+

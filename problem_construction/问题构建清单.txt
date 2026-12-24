@@ -1,0 +1,74 @@
+﻿NCS-SECMO 约束三目标问题构建文件
+
+主文件：NCS_SECMO_Problem.m。主文件包含全部 MATLAB 问题构建函数；
+private/matching_mex.mexw64 是原仓库的第三方匹配内核，不能删除。
+请整体保留本目录。复制到别处使用时不需要原 Appendix 或进化算法代码。
+
+一、包含的原始代码
+1. Main.m：目标基因与可靠相互作用的节点映射、BB/CC、约束子空间选择和末尾节点截断。
+2. NCS_SECMO_EA.m：仅提取 M=3、D、上下界及二进制域定义。
+3. Code_construct_PGIN/MainNetworkConstruction.m、SSN.m：个体网络的单患者构建公式。
+4. Calobj.m：驱动节点比例、控制能量、先验药物靶点损失，保持原目标列顺序。
+5. Calcv.m：根据 Cons 统计未覆盖目标数。
+6. Greedy_OBP_MCMC.m、Markov_chain_driver.m、New_Markov_chain_driver.m。
+7. check_Greedy.m、check_re_Greedy.m、check_Markov_sampling.m。
+8. check_subspace.m、check_IIP2.m、find_driver.m。
+9. matching.m、matching_mex.mexw64，以及匹配所需 get_matlab_bgl_options、
+   check_matlab_bgl、merge_options、merge_structs、set_matlab_bgl_default。
+
+二、与原文件的明确差异
+Calobj 增加正常/肿瘤表达表参数，替代固定 BRCA 文件读取；
+保留有限时域100点梯形积分和目标列顺序；有向矩阵指数改为收敛指数作用，
+不再假设特征向量正交；公共NCS_ControlEnergy函数记录输出可达残差。
+按用户2026-12-14要求，入口、构建和Calobj统一使用最大绝对行和缩放后的A；
+同文件嵌入normalize_network_matrix，仍可脱离原仓库使用。已归一化输入不重复缩放。
+Main的数据装配改为显式输入，校验维度、缺失及重复表达基因。
+AllowLegacyTrailingTrim=false时显式使用矩阵完整节点数，保留边表末端未出现的
+孤立先验节点，不伪造边；新版论文实验均采用此选项。
+对单层 Markov 链增加返回原链的保护，避免原 randperm 循环永不结束；
+正常多层链不变。少数无函数end的原文件仅补齐本地函数end。
+每个原文件的 SHA256、具体差异见 source_manifest.json。
+
+三、使用
+在 MATLAB 执行：
+  addpath('<本目录的绝对路径>');
+  [p,example] = NCS_SECMO_Problem();
+  [F,CV,detail] = p.evaluate(example.X);
+  save('my_problem.mat','p');
+
+构建真实患者问题的内存输入及文件输入模板均位于主文件开头。
+必需输入：个体网络A、对应基因顺序、先验label、输出目标CC/TargetFile、
+原Main中的可靠交互z/InteractionFile、正常期望状态与肿瘤初始状态。
+表达文本须与原Calobj的readtable约定一致：含表头，第1列基因、第2列数值。
+不能从解集的基因名字表独立恢复A、表达状态及完整优化问题。
+正常期望值也可只给numel(CC)个，按CC顺序自动零填充非输出节点。
+默认Seed=11，SubspaceIndex=1；可显式选择其他已生成子空间。
+固定Seed只控制构建过程，并在构建后恢复调用者原随机数流。
+若网络数据的原节点数大于z的最大节点索引，按Main仅截去尾部；
+记录于p.mapping，禁止截去目标或先验节点，不做任意重编号。
+
+四、返回的优化问题
+全部3个目标按最小化排列：
+  F1=sum(x)/D；F2=J；F3=1-x*label/D。
+变量x为二进制；与原Calobj/Calcv一样，输入>0.5取1，否则取0。
+线性约束：Cons*x'>=1；等价Aineq=-Cons，bineq=-1。
+CV是未覆盖目标的行数，CV=0才是可行。g=1-X*Cons'用于返回逐项约束。
+p.Calobj、p.Calcv、p.evaluate可单独求目标、CV或联合计算。
+p.All_Check_B保留全部采样矩阵，p.Cons仅取选定的一个子空间。
+原Main只使用第1个子空间；本构建不将各子空间取并集或交集。
+单个子空间不能直接当成给定数值A的全部原始秩约束可行域。
+
+五、依赖与适用范围
+MATLAB + Optimization Toolbox；从原始表达数据SSN构网还需要normcdf。
+附带的MEX是当前仓库的Windows 64位版本。其他平台须提供相应原版MEX。
+本文件保留原Greedy的适用范围：边表至少3行，目标有入边，索引和方向正确。
+有向A使用真正的矩阵指数作用；归一化显式记录，没有添加-I。
+z用于拓扑约束，A用于数值能量；原Main两者来源不同，不自动相互替代。
+先验label、差异目标标签和原始New_A均须由真实数据提供，不作虚构。
+不包含代理训练、非支配排序、交叉变异、环境选择、评价预算等求解器内容。
+
+六、核验
+运行 selftest_NCS_SECMO_Problem 验证：脱离原仓库代码的构建/评价、
+与原Greedy的全部采样矩阵一致、与原Calobj/Calcv数值一致、
+独立积分复算、原始秩条件、表达及目标映射、SSN构网、输入错误及保存重载。
+测试结果保存在 verification/，测试不修改原始程序或患者数据。

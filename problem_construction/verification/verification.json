@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "matlab_version": "24.2.0.3212159 (R2024b) Update 9",
+  "standalone_without_repository_path": true,
+  "external_repository_dependencies": [],
+  "sampled_subspaces": 7,
+  "all_subspaces_equal_original": true,
+  "sampled_drivers_equal_original": true,
+  "binary_decisions_checked": 512,
+  "linear_feasible_count": 216,
+  "numerical_rank_feasible_count": 511,
+  "all_linear_feasible_pass_original_rank": true,
+  "objective_test_cases": 17,
+  "original_objectives_max_relative_error": 0,
+  "independent_objectives_max_relative_error": 2.5794336805204517E-12,
+  "objective_order": [
+    "driver_fraction",
+    "control_energy",
+    "prior_target_loss"
+  ],
+  "file_mapping_and_expression_alignment": true,
+  "missing_and_duplicate_expression_rejected": true,
+  "subspace_selection_checked": true,
+  "legacy_tail_trim_checked": true,
+  "one_layer_markov_guard_checked": true,
+  "ssn_network_equal_original": true,
+  "rng_restored": true,
+  "save_reload_checked": true,
+  "sources_match_recorded_manifest": true,
+  "implementation_epoch": "normalized_directed_energy_v2",
+  "required_products": [
+    {
+      "Name": "MATLAB",
+      "Version": "24.2",
+      "ProductNumber": 1,
+      "Certain": true
+    },
+    {
+      "Name": "Optimization Toolbox",
+      "Version": "24.2",
+      "ProductNumber": 6,
+      "Certain": true
+    },
+    {
+      "Name": "Statistics and Machine Learning Toolbox",
+      "Version": "24.2",
+      "ProductNumber": 19,
+      "Certain": true
+    }
+  ]
+}

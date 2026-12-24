@@ -1,0 +1,180 @@
+{
+  "entry_file": "NCS_SECMO_Problem.m",
+  "objective_order": [
+    "driver_fraction",
+    "control_energy",
+    "prior_target_loss"
+  ],
+  "source_files": [
+    {
+      "source": "normalize_network_matrix.m",
+      "sha256": "daeb3c229dedc9247b54f943342d75c9993aeba676a60be8d90eaaf3da734010",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "NCS_ControlEnergy.m",
+      "sha256": "67a283a04d7a3f3a750e2e8663d4b799f0e0468da45f7cea2471cbe2d1f15d4c",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/Calobj.m",
+      "sha256": "bdd6f3a4eebbfb4af881dc6c1550c910431daba8b43f8ea3beaeb1736f4748ce",
+      "changes": [
+        "Explicit patient states; common directed-matrix finite-horizon energy evaluator, 100-point trapezoidal quadrature."
+      ]
+    },
+    {
+      "source": "Appendix/Calcv.m",
+      "sha256": "b469b79de2379c21852843b0e7f4ab7f73c49e6c60eb3b502a09db191ed26655",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/Greedy_OBP_MCMC.m",
+      "sha256": "efad0f1c8fa6a70cbb2ea23954c03d6074c942aade9711e494bb6df37bca10d9",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/Markov_chain_driver.m",
+      "sha256": "15905ea418a9f260c106786ee3b619b6c3715234f601126f9a4c4a3f82a7314d",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/New_Markov_chain_driver.m",
+      "sha256": "fadbf739473d265eef29c65e189da40ab3c4c5311379acccafa5a87aebc79b7e",
+      "changes": [
+        "Return the unchanged chain for a one-layer TK0, preventing the original randperm retry from looping forever."
+      ]
+    },
+    {
+      "source": "Appendix/check_Greedy.m",
+      "sha256": "afba2a0684ceec467a2eab0d7a50e5f15e6c672573dae21dae0388d388c862b1",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/check_re_Greedy.m",
+      "sha256": "e0ba492280f08c5f7c555a2d9a6bb57e5f1d12402a82e743c403e94ec76e9430",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/check_Markov_sampling.m",
+      "sha256": "8bca586968ebafdb1b6fe817f48ee3a697cf69b5b1efdf47b84fd571127df3a3",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/check_subspace.m",
+      "sha256": "6e5d2693091528dcfb95a70bb5095d8bcba9fa664c50a7877b34cffc6dce9759",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/check_IIP2.m",
+      "sha256": "6c95313435d39929ef78951df99110c64715782bcc995a7ad9350b842a6ba30b",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/find_driver.m",
+      "sha256": "e3b343fb8ae3f313b3415e94ca23a588cc41daa73d4bb996fc5c9f5456487244",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/matching.m",
+      "sha256": "c4de95b4cf71cc1cf2c0770e1293a23f1a4888f2b3468c9aad95433a422c5e7d",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/private/get_matlab_bgl_options.m",
+      "sha256": "12bc276d75dcba1b5cafa3fd86d976b0cd68b887086648a3d54bee23d04dfb12",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/private/check_matlab_bgl.m",
+      "sha256": "df3198ba21f42d7ade95b43d42b4cfe2c3a97f34a48270a39772818eaf5c9d6e",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/private/merge_options.m",
+      "sha256": "04bfd5896425b99d525332315a70be45afbb07c9b0874398e0c17b700df4a7f4",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/private/merge_structs.m",
+      "sha256": "ec8a4f8168e236f3e3e917909a1ca4dc9d07996ff29df83150ea92426f4f9685",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Appendix/set_matlab_bgl_default.m",
+      "sha256": "ac373318baa5256fcfa3713e510a00f9b1ca8e4d9225f75e9f738eb60c224dd0",
+      "changes": [
+        "Append explicit function end, required when embedding local functions."
+      ]
+    },
+    {
+      "source": "Code_construct_PGIN/SSN.m",
+      "sha256": "df709e2052616c61332f118269ee417c78b5a49f0113ddc8459ac99e7655ce6c",
+      "changes": [
+        "Unchanged function body; encoding and line endings normalized only."
+      ]
+    },
+    {
+      "source": "Appendix/private/matching_mex.mexw64",
+      "sha256": "f03d780ee23a0e80f14752c26fcfeb62a50973e806c676fb95546954d89605c8",
+      "changes": [
+        "Unmodified binary copied to private/."
+      ]
+    },
+    {
+      "source": "Main.m",
+      "sha256": "0632ce57d14084d75e33469a2c46645ecd3a8ba365bdb2c0549441ebd1495fae",
+      "changes": [
+        "Problem construction statements extracted into the public adapter; optimization/search and filesystem I/O omitted."
+      ]
+    },
+    {
+      "source": "NCS_SECMO_EA.m",
+      "sha256": "b52c7d4778adeafdc6745869f2513c00710c8904a63667b82d0f54f5092104d7",
+      "changes": [
+        "Problem construction statements extracted into the public adapter; optimization/search and filesystem I/O omitted."
+      ]
+    },
+    {
+      "source": "Code_construct_PGIN/MainNetworkConstruction.m",
+      "sha256": "a8a3b5aa9e9d7eb482ee80685edf1b884fae97eb0c312b3ebc7e47e0a0b42669",
+      "changes": [
+        "Problem construction statements extracted into the public adapter; optimization/search and filesystem I/O omitted."
+      ]
+    }
+  ],
+  "entry_sha256": "3f086c8b9be5c04501c1b793bb50fb46be904473e58eef2e7989edfc72c60d5f",
+  "third_party": "MatlabBGL matching wrapper: David Gleich / Stanford University, 2007-2008. Original attribution retained in the source."
+}
